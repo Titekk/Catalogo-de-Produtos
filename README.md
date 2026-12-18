@@ -54,8 +54,6 @@ Catalogo/
 
 ## Equipe
 
-- Integrante 1 (preencher nome completo)
-- Integrante 2 (preencher nome completo)
-- Integrante 3 (preencher nome completo)
-- Integrante 4 (preencher nome completo)
-- Integrante 5 (preencher nome completo)
+- João Galvão
+- Davi Bomfim
+- Nilmar Delgado

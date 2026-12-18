@@ -69,7 +69,7 @@ $mensagens = [
                                     </td>
                                     <td class="acoes">
                                         <a href="editar.php?id=<?php echo (int) $produto['id']; ?>" class="btn btn-editar">Editar</a>
-                                        <a href="excluir.php?id=<?php echo (int) $produto['id']; ?>" class="btn btn-excluir">Excluir</a>
+                                        <a href="excluir.php?id=<?php echo (int) $produto['id']; ?>" class="btn btn-excluir" onclick="return confirm('Tem certeza que deseja excluir este produto?');">Excluir</a>
                                     </td>
                                 </tr>
                             <?php endwhile; ?>
